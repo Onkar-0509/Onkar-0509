@@ -53,11 +53,11 @@
 
 Here are a few of the things I've built with 💖:
 
-🛒 **[ShopManager](https://github.com/Onkar-0509/Smart-Inventory-Management-System)**  
+🛒 **[ ShopManager – Smart Inventory Management System](https://github.com/Onkar-0509/Smart-Inventory-Management-System)**  
 Inventory and billing system with MongoDB analytics, WhatsApp billing, and supplier tracking.
 
 💬 **[Prescripto – AI-Powered Dynamic Appointment Scheduler](https://github.com/Onkar-0509/Prescripto-AI-Powered-Dynamic-Appointment-Scheduler.git)**  
-Realtime chat app using React + Firebase with clean UI and secure login.
+An AI-driven web application that intelligently schedules and manages doctor-patient appointments for efficient healthcare management.
 
 🍴 **[EasyServe](https://github.com/Onkar-0509/Canteen-Preorder-App.git)**  
 Canteen preorder platform that cuts wait time using the MERN stack and responsive UI.
@@ -76,6 +76,6 @@ Canteen preorder platform that cuts wait time using the MERN stack and responsiv
 ## 📊 GitHub Insights
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=onkar-0509&show_icons=true&theme=radical" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=onkar-0509&layout=compact&theme=radical" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Onkar-0509&show_icons=true&theme=radical" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Onkar-0509&layout=compact&theme=radical" height="180"/>
 </p>
