@@ -89,7 +89,7 @@ A canteen preorder system that minimizes wait time and improves order efficiency
 💡 **Contributor** — Smart India Hackathon 2024  
 📈 **300+ DSA Problems Solved** across LeetCode and GeeksforGeeks  
 💪 **LeetCode Rating:** 1400+  
-🎓 **Cummins Scholarship** Recipient for Academic Excellence  
+
 
 ---
 
